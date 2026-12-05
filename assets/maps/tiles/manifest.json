@@ -1,0 +1,19 @@
+{
+ "tileSize": 512,
+ "ext": "webp",
+ "levels": [
+  {
+   "scale": 2,
+   "cols": 6,
+   "rows": 4,
+   "path": "x2"
+  },
+  {
+   "scale": 4,
+   "cols": 12,
+   "rows": 8,
+   "path": "x4"
+  }
+ ],
+ "source": "Real-ESRGAN x4plus sobre map_isometric.png"
+}
